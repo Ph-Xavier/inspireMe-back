@@ -1,0 +1,11 @@
+# Dependências Node.js
+node_modules/
+
+# Logs do NPM
+logs
+*.log
+npm-debug.log*
+
+# Arquivos gerados pelos sistemas operacionais (Mac/Windows)
+.DS_Store
+Thumbs.db
