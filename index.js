@@ -26,6 +26,43 @@ const quotes = [
     text: "O futuro pertence àqueles que acreditam na beleza de seus sonhos.",
     author: "Eleanor Roosevelt",
   },
+  {
+    text: "A jornada de mil milhas começa com um único passo.",
+    author: "Lao-Tsé",
+  },
+  {
+    text: "O que nos parece uma provação amarga pode ser uma bênção disfarçada.",
+    author: "Oscar Wilde",
+  },
+  { text: "A persistência é o caminho do êxito.", author: "Charles Chaplin" },
+  {
+    text: "Você não precisa ser grande para começar, mas precisa começar para ser grande.",
+    author: "Zig Ziglar",
+  },
+  {
+    text: "Tudo o que um sonho precisa para ser realizado é de alguém que acredite que ele possa ser realizado.",
+    author: "Roberto Shinyashiki",
+  },
+  {
+    text: "A maior glória de viver não consiste em nunca cair, mas em nos levantarmos cada vez que caímos.",
+    author: "Nelson Mandela",
+  },
+  {
+    text: "Seja a mudança que você deseja ver no mundo.",
+    author: "Mahatma Gandhi",
+  },
+  {
+    text: "O único lugar onde o sucesso vem antes do trabalho é no dicionário.",
+    author: "Vidal Sassoon",
+  },
+  {
+    text: "Acredite que você pode, assim você já está no meio do caminho.",
+    author: "Theodore Roosevelt",
+  },
+  {
+    text: "Se você traçar metas absurdamente altas e falhar, seu fracasso será muito melhor que o sucesso de todos os outros.",
+    author: "James Cameron",
+  },
 ];
 
 // Rota principal
