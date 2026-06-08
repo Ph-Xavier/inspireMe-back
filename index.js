@@ -4,8 +4,13 @@ const cors = require("cors");
 const app = express();
 
 const corsOptions = {
-  origin: process.env.CORS_ORIGIN || "http://localhost:3000",
+  origin: [
+    "https://inspire-me-front.vercel.app",
+    "https://redesigned-disco-jgpww445vj4hp5x7-5000.app.github.dev"
+  ],
   optionsSuccessStatus: 200,
+  methods: "GET,POST,PUT,DELETE",
+  allowedHeaders: "Content-Type,Authorization"
 };
 
 app.use(cors(corsOptions));
@@ -70,22 +75,26 @@ const quotes = [
   },
 ];
 
-// Rota principal
-app.get("/", (req, res) => {
-  res.send(
-    "API InspireMe está rodando! Acesse /api/quote para uma citação aleatória.",
-  );
+// Rota base exigida
+app.get('/', (req, res) => {
+    res.send("API InspireMe online e operante!");
 });
 
-// Rota que retorna a citação aleatória
-app.get("/api/quote", (req, res) => {
-  const randomIndex = Math.floor(Math.random() * quotes.length);
-  const randomQuote = quotes[randomIndex];
-  res.json(randomQuote);
+// Nova Rota /v1 exigida para a Parte 2
+app.get('/v1', (req, res) => {
+    const dataAtual = new Date().toLocaleString('pt-BR', { timeZone: 'America/Sao_Paulo' });
+    const randomQuote = quotes[Math.floor(Math.random() * quotes.length)];
+    
+    res.json({
+        message: "Api v1 respondendo no container docker...",
+        chamada_em: dataAtual,
+        quote: randomQuote.text,
+        author: randomQuote.author
+    });
 });
 
-// Porta configurada para o Render
-const PORT = process.env.PORT || 3000;
-app.listen(PORT, () => {
-  console.log(`Servidor rodando na porta ${PORT}`);
+// Porta configurada via variável de ambiente
+const port = process.env.PORT || 5000;
+app.listen(port, () => {
+    console.log(`Servidor rodando na porta ${port}`);
 });
