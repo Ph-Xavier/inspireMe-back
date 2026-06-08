@@ -5,8 +5,8 @@ const app = express();
 
 const corsOptions = {
   origin: [
-    "https://inspire-me-front.vercel.app",
-    "https://redesigned-disco-jgpww445vj4hp5x7-5000.app.github.dev"
+    "inspire-me-front-docker.vercel.app",
+    "https://fuzzy-zebra-x4gqq99wqvq39xgv-8080.app.github.dev"
   ],
   optionsSuccessStatus: 200,
   methods: "GET,POST,PUT,DELETE",
